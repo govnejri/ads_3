@@ -1,0 +1,19 @@
+Assignment 3: Sorting and Searching Algorithm Analysis System
+Basic sorting algorithm: Bubble Sort
+Advanced sorting algorithm: Merge Sort
+Searching algorithm: Binary Search
+
+Size       Input        Bubble Sort (ns)   Merge Sort (ns)    Binary Search (ns)
+----------------------------------------------------------------------------
+10         Random       6500               8400               2600              
+10         Sorted       2500               4700               1100              
+100        Random       164700             60000              1400              
+100        Sorted       4200               21100              1200              
+1000       Random       3979500            138900             2400              
+1000       Sorted       6500               128800             2300              
+5000       Random       14271700           2405800            2400              
+5000       Sorted       4000               1898300            1700              
+
+Small random array example before and after Merge Sort:
+[6, 86, 46, 43, 47, 99, 33, 57, 32, 11]
+[6, 11, 32, 33, 43, 46, 47, 57, 86, 99]

@@ -69,9 +69,13 @@ Binary Search is more efficient than Linear Search for sorted arrays because it 
 
 ## Screenshots
 
-Program output screenshot:
+Terminal output screenshots from different runs:
 
-![Program output](docs/screenshots/program-output.png)
+![Terminal run 1](docs/screenshots/terminal-run-1.png)
+
+![Terminal run 2](docs/screenshots/terminal-run-2.png)
+
+![Terminal run 3](docs/screenshots/terminal-run-3.png)
 
 The raw output is also saved in `docs/results/latest-output.txt`.
 
